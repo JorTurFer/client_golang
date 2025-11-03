@@ -17,7 +17,11 @@ require (
 	google.golang.org/protobuf v1.36.10
 )
 
+replace github.com/prometheus/common => github.com/jorturfer/common v0.0.0-20251103122142-1e6ccf70d78d
+
 require (
+	github.com/golang-jwt/jwt/v5 v5.3.0 // indirect
+	github.com/google/uuid v1.6.0 // indirect
 	github.com/jpillora/backoff v1.0.0 // indirect
 	github.com/kr/pretty v0.3.1 // indirect
 	github.com/modern-go/concurrent v0.0.0-20180306012644-bacd9c7ef1dd // indirect
